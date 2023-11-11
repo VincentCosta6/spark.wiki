@@ -1,4 +1,4 @@
-Commands can get complicated very quickly and can very quickly look like a tree structure. If you want to have subcommands within subcommands you can do this very easily in spark. 
+Commands can get complicated quickly and can end up with tree like structures. If you want to have subcommands within subcommands you can do this too. 
 
 Current shop:
 ```java
@@ -72,3 +72,5 @@ Tells spark that `/shop admin` is a class that contains more commands!
 Now when the player enters: `/shop admin`, the `onCommand` method in `ShopAdminCommands` will run!
 
 Or when the player enters:  `/shop admin add-item` the `onAddItemCommand` method in `ShopAdminCommands` will run!
+
+Or when the player enters: `/shop admin hello`, since there is no hello command, it defaults back to `onCommand`!
