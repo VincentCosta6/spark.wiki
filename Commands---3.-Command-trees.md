@@ -21,7 +21,7 @@ public class ShopRootCommand implements Command {
 
 Say we wanted to have a new route called `admin` that could have multiple subcommands within it. Say we want `/shop admin add-item` to allow admins to modify the shop.
 
-Here you would create another class within your commands shop package: say `AdminShopCommands`.
+Here you would create another class within your commands shop package: say `ShopAdminCommands`.
 
 ```java
 package com.plugin.example.commands.shop;
