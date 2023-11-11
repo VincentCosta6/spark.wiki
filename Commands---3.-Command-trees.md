@@ -55,7 +55,8 @@ public class ShopCommandRoot implements Command {
     }
 ```
 
-This line: ```java
+This line: 
+```java
 @CommandHandler(name = "admin")
 public ShopAdminCommands adminCommands;
 ```
