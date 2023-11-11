@@ -32,6 +32,12 @@ public class ShopAdminCommands implements Command {
         context.playerCommandEvent().player().sendMessage("admin command!");
         return false;
     }
+
+    @CommandHandler(name = "add-item", description = "usage: add-item [item-id] [amount]")
+    public boolean onAddItemCommand(CommandContext context) {
+        context.playerCommandEvent().player().sendMessage("add item command!");
+        return false;
+    }
 }
 ```
 
@@ -64,3 +70,4 @@ public ShopAdminCommands adminCommands;
 Tells spark that `/shop admin` is a class that contains more commands!
 
 Now when the player enters: `/shop admin`, the `onCommand` method in `ShopAdminCommands` will run!
+Or when the player enters:  `/shop admin add-item` the `onAddItemCommand` method in `ShopAdminCommands` will run!
