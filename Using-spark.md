@@ -9,4 +9,4 @@ public final class PluginEntry extends SparkPlugin {
 }
 ```
 
-2. Congratulations, your plugin is now running spark!
+Congratulations, your plugin is now running spark!
