@@ -13,7 +13,7 @@ public class PlayerState extends DataStoreItem {
 
     public static PlayerState createDefault(Player player) {
         PlayerState newState = new PlayerState();
-        newState.magicka = 100;
+        newState.cash = 10000.0f;
         newState.playerId = player.getUniqueId().toString();
         return newState;
     }
