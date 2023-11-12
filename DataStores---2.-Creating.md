@@ -1,4 +1,4 @@
-Creating a `DataStore` is simple. For best practice, create a `datastores` package and put all of your `DataStore` classes there, bonus points for adding another package for each 1DataStore1 type.
+Creating a `DataStore` is simple. For best practice, create a `datastores` package and put all of your `DataStore` classes there, bonus points for adding another package for each `DataStore` type.
 
 1. First create the individual object that that datastore will have multiple items for:
 ```java
