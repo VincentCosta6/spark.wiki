@@ -5,7 +5,7 @@ The structure would look something like this:
 {
     "name": "PlayerStateDataStore",
     "version": 1,
-    "map": {
+    "data": {
         "<player 1's UUID>": {
               "money": 120568,
               "faction": "squad1's UUID",
