@@ -3,13 +3,8 @@ Creating a `DataStore` is simple. For best practice, create a `datastores` packa
 1. First create the individual object that that datastore will have multiple items for:
 ```java
 public class PlayerState extends DataStoreItem {
-    public String playerId; // the key to link this object to
+    @ItemKey public String playerId; // the key to link this object to
     public float cash = 10000.0f;
-
-    @Override
-    public String getItemId() {
-        return playerId;
-    }
 
     public static PlayerState createDefault(Player player) {
         PlayerState newState = new PlayerState();
