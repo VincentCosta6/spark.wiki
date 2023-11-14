@@ -30,4 +30,4 @@ public void onBeforeFrameworkRegistrations() {
 }
 ```
 
-Now when spark comes across a `CustomService.class` it will call your lambda to construct the service! This service will get injected like other services!
+Now when spark comes across `CustomService.class` during the service registration phase, it will use your lambda to construct the service! This service will get injected like other services!
