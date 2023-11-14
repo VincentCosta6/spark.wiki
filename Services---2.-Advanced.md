@@ -22,7 +22,7 @@ public class CustomService {
 
 At the moment spark only supports singleton services, so you can only create one service and have it shared throughout your project
 
-Now we need to tell spark how to create these services add this to your plugin entry:
+Now we need to tell spark how to create these services, add this to your plugin entry:
 
 ```java
 public void onBeforeFrameworkRegistrations() {
