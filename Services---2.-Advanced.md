@@ -1,4 +1,4 @@
-Some of your services may require extra objects that spark does not provide. Things such as cache stores, databases, custom datastructures, etc. Services in spark support this feature.
+Some of your services may require extra objects that spark does not provide. Things such as cache stores, databases, custom datastructures, etc. Not to fret, we can tell spark how to construct these more advanced services!
 
 Take your existing service and add a constructor to it:
 ```java
