@@ -2,7 +2,22 @@ Some of your services may require extra objects that spark does not provide. Thi
 
 Take your existing service and add a constructor to it:
 ```java
+@Service
+public class CustomService {
+    @Inject Framework framework;
+    @Inject PlayerStateDataStore playerStore;
 
+    int test;
+
+    public CustomService(int test) {
+        this.test = test;
+    }
+
+    public void printTestAndPlayerStateCount() {
+        framework.log("hello! " + this.test);
+        framework.log("PlayerStates: " + playerStore.size());
+    }
+}
 ```
 
 At the moment spark only supports singleton services, so you can only create one service and have it shared throughout your project
