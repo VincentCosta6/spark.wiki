@@ -20,7 +20,7 @@ When an event or player command occurs. you could retrieve the information speci
 @Inject PlayerStateDataStore playerStore;
 
 @EventHandler
-public void onPlayerMove(PlayerInteractEvent event) {
+public void onPlayerInteract(PlayerInteractEvent event) {
     Player player = event.getPlayer();
 
     // gets the player's specific state
