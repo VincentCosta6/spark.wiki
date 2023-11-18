@@ -67,7 +67,9 @@ public class PlayerMove implements Listener {
         PlayerState playerState = playerStateDataStore.getOrDefaultCreate(player);
 
         framework.log(playerState.toString());
-        playerState.magicka -= 1;
+        playerState.mutate(() -> {
+            playerState.magicka -= 1;
+        });
     }
 }
 ```
