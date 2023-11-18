@@ -1,6 +1,8 @@
-You may want to react to data store items changing. For instance, updating a player's scoreboard which has an entry linked to their cash or mana amounts. Instead of having to manually update the scoreboard whenever you change `PlayerState`, you can have the `ScoreboardService` listen for `PlayerState` changes and automatically update the scoreboard
+You may want to react to data store items changing. For instance, updating a player's scoreboard which has an entry linked to their cash or mana amounts. Instead of having to manually update the scoreboard whenever you change `PlayerState`, you can have the `ScoreboardService` listen for `PlayerState` changes and automatically update the scoreboard.
 
 For this, we can utilize the `@ObserveMutation` annotation.
+
+> NOTE: Observables only work for services
 
 Example:
 
