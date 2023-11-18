@@ -59,6 +59,7 @@ public class PlayerStateDataStore extends DataStore<PlayerState> {
 3. Using a `DataStore`:
 Using a DataStore is quite simple, this injection method will work for both events and commands:
 ```java
+@RegisterEvents
 public class PlayerMove implements Listener {
     @Inject Framework framework;
     @Inject PlayerStateDataStore playerStateDataStore;
