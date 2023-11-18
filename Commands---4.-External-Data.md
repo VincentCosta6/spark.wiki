@@ -26,4 +26,4 @@ When your command is registered, spark will see this line:
 @Inject PlayerDataStore playerStore;
 ```
 
-looks for a PlayerDataStore and then injects the value into the variable. You can inject your own custom objects, though it is quite complex, see tutorial here
+looks for a PlayerDataStore and then injects the value into the variable. You can inject your own custom objects, via Services!
