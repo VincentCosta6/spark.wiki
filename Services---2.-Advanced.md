@@ -25,6 +25,7 @@ At the moment spark only supports singleton services, so you can only create one
 Now we need to tell spark how to create these services, add this to your plugin entry:
 
 ```java
+@Override
 public void onBeforeFrameworkRegistrations() {
     framework.registerSingletonServiceFactory(CustomService.class, () -> new CustomService(6));
 }
