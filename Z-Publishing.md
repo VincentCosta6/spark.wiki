@@ -1,0 +1,3 @@
+spark uses a complex Java feature called Reflections in order to find your services, commands, and datastores and register them when the plugin starts. In order for spark to achieve this, spark has to have a copy of the classes during runtime. 
+
+When building a `.jar` of your plugin for distribution, make sure you are publishing the shadow jar that is generated, if you publish the normal `.jar` without the class definitions, spark will not be able to find your objects during the plugin setup phase and your plugin will fail to start
