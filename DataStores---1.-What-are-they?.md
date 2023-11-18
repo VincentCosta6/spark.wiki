@@ -28,7 +28,9 @@ public void onPlayerMove(PlayerInteractEvent event) {
     PlayerState playerState = playerStore.getOrDefaultCreate(player); 
 
     framework.log(playerState.toString());
-    playerState.magicka -= 1;
+    playerState.mutate(() -> {
+        playerState.magicka -= 1;
+    });
 }
 ```
 
