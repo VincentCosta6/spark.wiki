@@ -11,7 +11,7 @@ Example:
 public class ScoreboardService {
     @Inject PlayerStateDataStore playerStateDataStore;
 
-    @ObserveMutation(type=PlayerState.class)
+    @ObserveMutation
     private void onMutation(PlayerState state) {
         Player player = Bukkit.getPlayer(UUID.fromString(state.playerId));
         updateScoreboard(player);
