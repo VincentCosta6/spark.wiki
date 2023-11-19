@@ -22,5 +22,5 @@
       <li><a href="https://github.com/VincentCosta6/spark/wiki/Services---3.-Observables">Observables</a></li>
     </ul>
   </li>
-  <li><a href="https://github.com/VincentCosta6/spark/wiki/Z-Publishing">Publishing</a></li>
+  <li><a href="https://github.com/VincentCosta6/spark/wiki/Publishing">Publishing</a></li>
 </ul>
