@@ -1,0 +1,1 @@
+You may want to create a Bukkit runnable in spark and consume your services and datastores. Heres how to do that:
