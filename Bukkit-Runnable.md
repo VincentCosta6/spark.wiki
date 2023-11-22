@@ -22,7 +22,7 @@ public class RunnableService {
 ```java
 @Override
 public void onFrameworkEnable() {
-    RunnableService service = (RunnableService) framework.serviceRegistry.getItem(RunnableService.class);
+    RunnableService service = (RunnableService) framework.serviceRegistry.get(RunnableService.class);
 
     service.createRunnable();
 }
