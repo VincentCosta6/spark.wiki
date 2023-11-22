@@ -5,7 +5,7 @@ The structure would look something like this:
 {
     "name": "PlayerStateDataStore",
     "version": 1,
-    "data": {
+    "values": {
         "<player 1's UUID>": {
               "money": 120568,
               "faction": "squad1's UUID",
@@ -34,4 +34,4 @@ public void onPlayerInteract(PlayerInteractEvent event) {
 }
 ```
 
-When the server is shut down, all datastores are saved to a local file on the server. Specifically the `plugins/<your plugin name>` folder as `.store` files. When the server starts again, the datastores are regenerated from these files.
+When the server is shut down, all datastores are saved to a local file on the server. Specifically the `plugins/<your plugin name>` folder as `.store.json` files. When the server starts again, the datastores are regenerated from these files.
