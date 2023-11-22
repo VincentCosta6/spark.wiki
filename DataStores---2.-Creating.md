@@ -4,7 +4,7 @@ Creating a `DataStore` is simple.
 
 1. First create the individual object that that datastore will have multiple items for:
 ```java
-public class PlayerState extends DataStoreItem {
+public class PlayerState extends DataStoreItem<PlayerState> {
     @ItemKey 
     public String playerId; // the key to link this object to
     public float cash = 10000.0f;
