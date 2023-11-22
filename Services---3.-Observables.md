@@ -17,6 +17,12 @@ public class ScoreboardService {
         updateScoreboard(player);
     }
 
+    @ObserveMutation
+    private void onMutation(PlayerState state, PlayerState oldState) {
+        Player player = Bukkit.getPlayer(UUID.fromString(state.playerId));
+        updateScoreboard(player);
+    }
+
     ... rest of implementation
 }
 ```
